@@ -1,5 +1,5 @@
 
-# ExtremeROM Nexus Build Guide
+# ExtremeROM Build Guide
 
 
 Requirements:
