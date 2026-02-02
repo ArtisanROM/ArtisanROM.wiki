@@ -31,7 +31,7 @@ Press volume up and then you're done
 Your device should reset after this and boot back into stock
 
 #
-## [Back to installation guide 📃](https://github.com/ExtremeXT/ExtremeROM/wiki/Installation-Guide)
+## [Back to installation guide 📃](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Installation-Guide)
 
 Written by enda in about 10 minutes
 
