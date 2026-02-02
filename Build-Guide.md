@@ -43,7 +43,7 @@ After running this, just run the original dependency command again.
 After you have got all the dependencies to install, start off by cloning this Repo with GIT
 
 ```bash
-git clone --recurse-submodules https://github.com/ExtremeXT/ExtremeROM.git
+git clone --recurse-submodules https://github.com/ArtisanROM/ExtremeROM-Revived.git
 ```
 
 ⚠️ **MAKE SURE THAT YOU HAVE ALL OF THE SUBMODULES CLONED**
@@ -70,7 +70,7 @@ Replace [Your name] with your name!
 Now you can cd to your cloned ExtremeROM repo.
 
 ```bash
-cd ExtremeROM
+cd ExtremeROM-Revived
 ```
 
 ## Setup your build enviroment
@@ -88,7 +88,7 @@ If you are unsure of your codename, Please check with either `. buildenv.sh` or 
 Now that your build environment is setup, you can start compiling it with the command below!
 
 ```bash
-m
+quant
 ```
 
 ExtremeROM Nexus should start building instantly, starting by downloading the firmwares, extracting them then making the ROM!
