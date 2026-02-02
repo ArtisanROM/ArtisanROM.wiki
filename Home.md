@@ -8,7 +8,7 @@
 
 ### [Bootloader Unlock Guide](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Bootloader-Unlock-Guide)
 
-### [Build Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Build-Guide) [Developers Only]
+### [Build Guide](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Build-Guide) [Developers Only]
 
 ### [Capture Logs Guide](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Capture-logs)
 
