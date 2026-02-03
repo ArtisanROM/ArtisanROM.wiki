@@ -55,4 +55,4 @@ Recreate your issue on your device.
 
 Once you've reproduced the problem, hit Ctrl+C on your keyboard to stop logging.
 
-Send us (either over [Github](https://github.com/ExtremeXT/ExtremeROM/issues/new) or [Telegram](https://t.me/+miLVEmvg0gY2Nzk0)) the new bug.log file located in either your platform-tools folder, or the folder in wich you executed the command.
+Send us the new bug.log file located in either your platform-tools folder, or the folder in wich you executed the command.
