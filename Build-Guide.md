@@ -114,7 +114,7 @@ If there has been a new commit to ExtremeROM Nexus and you would like to build a
 This can be done with the following command
 
 ```bash
-git fetch origin && git pull origin fifteen && git submodule update --init --recursive
+git fetch origin && git pull origin sixteen && git submodule update --init --recursive
 ```
 
 Now Cleanup and you can build!
