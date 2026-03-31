@@ -1,1 +1,1 @@
-ExtremeROM Revived ©️2025 - present (Wiki made by Enda and Oskar)
+ArtisanROM ©️2025 - present (Wiki made by Enda, Oskar and Android Artisan)
