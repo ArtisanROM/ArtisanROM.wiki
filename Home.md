@@ -1,19 +1,21 @@
-# ![ExtremeROM banner](https://github.com/ArtisanROM/ExtremeROM-Revived/blob/sixteen/readme-res/banner.png)
+# ![ExtremeROM banner](https://github.com/ArtisanROM/ArtisanROM/blob/sixteen/readme-res/banner.png)
 
-# Welcome to the ExtremeROM wiki! 📖
+# Welcome to the ArtisanROM wiki! 📖
 
 ## Quick-links to different parts of the wiki
 
-### [Play Integrity Fix Guide](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Achieving-Strong-Play-Integrity)
+### [Play Integrity Fix Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Achieving-Strong-Play-Integrity)
 
-### [Bootloader Unlock Guide](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Bootloader-Unlock-Guide)
+### [Bootloader Unlock Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Bootloader-Unlock-Guide)
 
-### [Build Guide](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Build-Guide) [Developers Only]
+### [Build Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Build-Guide) [Developers Only]
 
-### [Capture Logs Guide](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Capture-logs)
+### [Capture Logs Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Capture-logs)
 
-### [Installation Guide](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Installation-Guide)
+### [Installation Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Installation-Guide)
 
-### [Supported Models](https://github.com/ArtisanROM/ExtremeROM-Revived/wiki/Supported-models)
+### [Supported Models](https://github.com/ArtisanROM/ArtisanROM/wiki/Supported-models)
+
+### [Updater Root Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Updater-Root-Guide)
 
 Thats about it for now!
