@@ -18,4 +18,6 @@
 
 ### [Updater Root Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Updater-Root-Guide)
 
+### [KSU-Next Error Fix Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Root-Error-Guide)
+
 Thats about it for now!
