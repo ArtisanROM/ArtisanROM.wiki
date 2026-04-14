@@ -1,4 +1,4 @@
-# ExtremeROM Installation Guide
+# ArtisanROM Installation Guide
 
 
 ## Requirements:
