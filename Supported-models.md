@@ -1,6 +1,21 @@
 # SUPPORTED MODELS
 
 #
+## **S10 Series**
+
+
+S10e           (SM-G970F)                 `beyond0lte`
+
+S10            (SM-G973F)                 `beyond1lte`
+
+S10+           (SM-G975F)                 `beyond2lte`
+
+S10 5G         (SM-G977B)                 `beyondx`
+
+
+#
+
+#
 ## **S20 Series**
 
 S20 FE         (SM-G780F)                 `r8s`
@@ -19,5 +34,5 @@ Note 20        (SM-N980F/SM-N981B)       `c1s`
 Note 20 Ultra  (SM-N985F/SM-N986B)       `c2s`
 
 
-## IF YOUR DEVICE ISNT HERE, IT IS <ins>NOT</ins> SUPPORTED BY EXTREMEROM OFFICIALLY.
+## IF YOUR DEVICE ISNT HERE, IT IS <ins>NOT</ins> SUPPORTED BY ARTISANROM OFFICIALLY.
 
