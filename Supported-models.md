@@ -1,6 +1,5 @@
 # SUPPORTED MODELS
 
-#
 ## **S10 Series**
 
 
@@ -11,9 +10,6 @@ S10            (SM-G973F)                 `beyond1lte`
 S10+           (SM-G975F)                 `beyond2lte`
 
 S10 5G         (SM-G977B)                 `beyondx`
-
-
-#
 
 #
 ## **S20 Series**
