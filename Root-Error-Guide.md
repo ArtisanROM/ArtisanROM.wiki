@@ -21,7 +21,7 @@ This happens because newer KernelSU Next kernels require a matching (newer) app,
 - Tap **Uninstall**
 
 ### 2. Download the correct version
-- [Download KernelSU Next here](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.1.0/KernelSU_Next_v3.1.0-spoofed_33024-release.apk)
+- [Download KernelSU Next here](https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.2.0/KernelSU_Next_v3.2.0_33129-release.apk)
 
 ### 3. Install it
 - Open the downloaded APK
