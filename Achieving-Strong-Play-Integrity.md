@@ -1,75 +1,24 @@
-# How to get Strong Play Integrity.
-
-## Recently, Google has been cracking down on Play Integrity fixes and banning keyboxes. Every now and then check with the integrity checker app if you meet 3 ticks still and if you don't just follow the guide again from [here](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity).
-
-### This guide isn't just for ExtremeROM, it may work on others although this is the method we have tested and confirmed working on ExtremeROM.
-
-### Requirements:
-* The phone itself (duh)
-* [The ReZygisk Module](https://github.com/PerformanC/ReZygisk/releases/) (Download the release zip)
-* [The PlayIntegrityFork module](https://github.com/osm0sis/PlayIntegrityFork/releases)
-* [The TrickyStore module](https://github.com/5ec1cff/TrickyStore/releases)
-* [The TrickyAddon Module](https://github.com/KOWX712/Tricky-Addon-Update-Target-List/)
-
-
-### In this guide you do NOT need a computer, this can be done entirely on the phone since ExtremeROM comes with KernelSU Next
-
-To learn more about what play integrity values mean, check on the official android website [here](https://developer.android.com/google/play/integrity/verdicts#optional-device-labels).
-
-#
-
-# Lets get started!
-
-By default, ExtremeROM only meets the basic integrity requirements. But if you are having issues with integrity, follow this guide
-
-## Download the requirements
-
-Firstly, download the required modules listed above from their respective Github release pages.
-
-Once you have all the requirements downloaded, follow onto the next step
-
-#
-
-## Installing all the modules
-
-Now that all of your modules are downloaded, open the KernelSU Next app that comes bundled with ExtremeROM
-
-Once you have it opened, navigate to the "Module" tab on the bottom of the screen and tap install
-
-Now go to the folder you downloaded the modules to and install them in the order they are in the list
-
-💡 While installing modules, theres no need to reboot until the last one. Just go back with the back gesture/button and install the others.
-
-⚠️ Do not panic if after the reboot there is no Tricky Addon module in your module list, all it does is give a user friendly gui to the Tricky Store module
-
-#
-
-## Configuring the modules
-
-Now that all of the modules are installed, lets start configuring them!
-
-Firstly, open the KernelSU Next app again and go to the module tab again.
-
-Now that you're back on the module tab look for the `Play Integrity Fork` module and press the `Action` button.
-
-Once the script has finished, press the close button.
-
-Now look for the `Tricky Store` module and press the `Open` button on it`
-
-Once the `Tricky Addon` menu is up press the hamburger menu in the top right corner (the 3 lines)
-
-Tap `Select All`, `Deselect Unnecessary` and `Set Valid Keybox`
-
-Once you have done those go back into the hamburger menu and select `Set Security Patch` then in the menu that appears `Get Security Patch Date`
-
-Once it has fetched the info press the save button to close the dialog box.
-
-Now press the `Save` button in the bottom middle of the `Tricky Addon` menu and we're done!
-
-#
-
-## Checking to see if everything worked
-
-To check if you have done everything correctly, download the [Play Integrity API Checker](https://play.google.com/store/apps/details?id=gr.nikolasspyr.integritycheck&hl=en_us) app from google play and press the `CHECK` button in the app
-
-If everything went well, all 3 should turn green with ticks!
+# How to get 3 ticks in Play Integrity
+*By **wbao2612***
+This guide works with all **OneUI ROMs**, including **ArtisanROM**. Iâ€™m not sure if it works on AOSP or not; if you face any problems, you can DM or tag me on Discord (wbao2612)
+*Special thanks to **juanma** (Discord: juanjijija_op).*
+## 1. Play Integrity:
+### 1.1: Preparation
+- A rooted phone (I'm using KernelSU).
+- 5 modules, including:
+ - Play Integrity Fix by chiteroman
+ - Tricky Store
+ - Tricky Addon Module
+ - Zygisk Next
+ - Yurikey Manager
+**Note:** You can download all of these from GitHub.
+### 1.2: Install modules in order:
+**Zygisk Next** -> **Tricky Store** -> **Tricky Addon** -> **Play Integrity Fix** -> **Yurikey Manager**.
+**Restart your phone after everything is installed.**
+### 1.3: Setting up:
+**Zygisk Next**: After restarting, open KernelSU, scroll down, and click on Zygisk Next. In Settings, change Denylist Policy from Disabled/Enforced to Unmount only. Then, tick "Use anonymous memory" and "Use Zygisk Next linker". Exit Zygisk Next and move to the next step.
+**Play Integrity Fix**: Open the app and tick all available options in the menu. Click "Fetch" -> "Random", then select GitHub and let it run. Once finished, exit and move to the next step.
+**Tricky Store**: Open Tricky Store, tap the three dots, and select the first option on the left (Select All). Tap the three dots again and select "Deselect Unnecessary". Tap them once more, select "Set Security Patch", then go to Advanced -> Get Security Patch Date -> Save. Finally, tap the Save button at the bottom right. Exit and proceed.
+**Yurikey Manager**: Click the Play button (Run) and let it complete. Exit and restart your phone.
+Once your phone has booted, install any **Play Integrity Checker** and run a test. If all 3 ticks are green, youâ€™ve succeeded! Otherwise, try performing all the steps again. If it still doesn't work, feel free to message me.
+Video tutorial (EROM 2.6.1 with other kernel): https://drive.google.com/file/d/1qwDig8QPn3bL010YcEhukwgpXsQSDvhQ/view?usp=drivesdk
