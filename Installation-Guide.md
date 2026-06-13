@@ -136,7 +136,7 @@ Once the zip is finished installing press "Reboot System" and you're good to go!
 
 Now that you're done with installing, why not check out our play integrity fix guide so your device can achieve strong play integrity (this usually fixes some Google related bugs)
 
-[Play Integrity Fix Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity)
+[Play Integrity Fix Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Achieving-Strong-Play-Integrity)
 
 #
 
@@ -218,7 +218,7 @@ Once the zip is finished installing press "Reboot System" and you're good to go!
 
 Now that you're done with installing, why not check out our play integrity fix guide so your device can achieve strong play integrity (this usually fixes some Google related bugs)
 
-[Play Integrity Fix Guide](https://github.com/ExtremeXT/ExtremeROM/wiki/Achieving-Strong-Play-Integrity)
+[Play Integrity Fix Guide](https://github.com/ArtisanROM/ArtisanROM/wiki/Achieving-Strong-Play-Integrity)
 
 Written by @EndaDwagon and @osrott61 (no kang pls)
 
