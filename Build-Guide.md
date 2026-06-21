@@ -43,7 +43,7 @@ After running this, just run the original dependency command again.
 After you have got all the dependencies to install, start off by cloning this Repo with GIT
 
 ```bash
-git clone --recurse-submodules https://github.com/ArtisanROM/ExtremeROM-Revived.git
+git clone --recurse-submodules https://github.com/ArtisanROM/ArtisanROM.git
 ```
 
 ⚠️ **MAKE SURE THAT YOU HAVE ALL OF THE SUBMODULES CLONED**
@@ -66,11 +66,11 @@ git config --global user.name [Your name]
 
 Replace [Your name] with your name!
 
-## CD to the ExtremeROM Directory
-Now you can cd to your cloned ExtremeROM repo.
+## CD to the ArtisanROM Directory
+Now you can cd to your cloned ArtisanROM repo.
 
 ```bash
-cd ExtremeROM-Revived
+cd ArtisanROM
 ```
 
 ## Setup your build enviroment
@@ -81,7 +81,7 @@ Now that you are in your ExtremeROM folder, Setup your build environment for the
 . buildenv.sh [Codename]
 ```
 
-If you are unsure of your codename, Please check with either `. buildenv.sh` or checking the [Supported Models](https://github.com/ExtremeXT/ExtremeROM/wiki/Supported-models) wiki.
+If you are unsure of your codename, Please check with either `. buildenv.sh` or checking the [Supported Models](https://github.com/ArtisanROM/ArtisanROM/wiki/Supported-models) wiki.
 
 ## Start building
 
@@ -91,21 +91,11 @@ Now that your build environment is setup, you can start compiling it with the co
 quant
 ```
 
-ExtremeROM Nexus should start building instantly, starting by downloading the firmwares, extracting them then making the ROM!
+ArtisanROM should start building instantly, starting by downloading the firmwares, extracting them then making the ROM!
 
-Once it is done compiling, the output should be in ExtremeROM/out
+Once it is done compiling, the output should be in ArtisanROM/out
 
 # Extras
-
-## Clean build
-
-If you would like to build for another device you can clean up your build enviroment ready for another device!
-
-This can be done with the following command 
-
-```bash
-erom cleanup work_dir 
-```
 
 ## Updating your clone after a commit
 
