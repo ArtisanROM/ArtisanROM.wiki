@@ -5,7 +5,7 @@
 * A Computer with the required [Samsung USB Drivers](https://developer.samsung.com/android-usb-driver)
 * [Odin3 ](https://dl2018.sammobile.com/Odin.zip)
 * [ADB Platform Tools](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
-* A copy of ArtisanROM for your device [Releases](https://github.com/ExtremeXT/ExtremeROM/releases)
+* A copy of ArtisanROM for your device [Releases](https://github.com/ArtisanROM/ArtisanROM/releases)
 * The phone itself (duh)
 * A USB C cable with data support
 * A functional brain
