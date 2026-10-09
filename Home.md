@@ -1,4 +1,4 @@
-# ![ExtremeROM banner](https://github.com/ArtisanROM/ArtisanROM/blob/sixteen/readme-res/banner.png)
+# ![ExtremeROM banner](https://github.com/ArtisanROM/ArtisanROM/blob/sixteen-qpr2/readme-res/banner.png)
 
 # Welcome to the ArtisanROM wiki! 📖
 
