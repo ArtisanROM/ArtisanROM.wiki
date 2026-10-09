@@ -88,7 +88,7 @@ If you are unsure of your codename, Please check with either `. buildenv.sh` or 
 Now that your build environment is setup, you can start compiling it with the command below!
 
 ```bash
-quant
+aether
 ```
 
 ArtisanROM should start building instantly, starting by downloading the firmwares, extracting them then making the ROM!
@@ -104,7 +104,7 @@ If there has been a new commit to ExtremeROM Nexus and you would like to build a
 This can be done with the following command
 
 ```bash
-git fetch origin && git pull origin sixteen && git submodule update --init --recursive
+git fetch origin && git pull origin sixteen-qpr2 && git submodule update --init --recursive
 ```
 
 Now Cleanup and you can build!
